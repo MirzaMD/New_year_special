@@ -1,0 +1,27 @@
+export const images: string[] = Array.from({length:25}, (_, i)=>`/images/${i+1}.jpg`)
+export const quotes: string[] = [
+  "You are allowed to grow at your own pace.",
+  "Small steps still move you forward.",
+  "You are doing better than you think.",
+  "Consistency matters more than perfection.",
+  "Even slow progress is progress.",
+  "Your effort is not invisible.",
+  "You are becoming who you need to be.",
+  "Rest is part of the journey, not a setback.",
+  "You are stronger than yesterday.",
+  "It is okay to take your time.",
+  "Growth does not have to be loud.",
+  "You are learning, and that is enough.",
+  "Your presence has value.",
+  "Quiet progress still counts.",
+  "You are allowed to begin again.",
+  "What you build today supports tomorrow.",
+  "You are not behind. You are on your path.",
+  "Patience with yourself is a form of strength.",
+  "Every day adds something unseen.",
+  "You do not need to rush your becoming.",
+  "Your journey is unfolding as it should.",
+  "Gentle effort creates lasting change.",
+  "You are allowed to take up space.",
+  "The light finds those who keep moving."
+];
