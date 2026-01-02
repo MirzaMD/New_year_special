@@ -109,7 +109,7 @@ export default function MainPage() {
       {/* Background Music */}
       <audio
         ref={audioRef}
-        src="/audios/no_guidance.mpeg"
+        src="/audios/marry_you.mpeg"
         loop
       />
     </div>
